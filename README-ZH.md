@@ -21,6 +21,7 @@
 | 栏目 | 路径 |
 | :-- | :-- |
 | macOS 27 | [`/p/macos27`](https://eyvercc.github.io/p/macos27/) |
+| Hush | [`/p/hush`](https://eyvercc.github.io/p/hush/) |
 | 个人 | [`/about`](https://eyvercc.github.io/about/) |
 | 档案 | [`/certificates`](https://eyvercc.github.io/certificates/) |
 | 联系 | [`/contact`](https://eyvercc.github.io/contact/) |
@@ -32,6 +33,8 @@
 <p align="center">
   <img src="./assets/screenshots/work.png" alt="macOS 27" width="900">
 </p>
+
+**[Hush](https://github.com/eyvercc/hush).** 一款把所有数据保存在本机的 Chrome 密码管理器：一键注册、自动填充、通行密钥和 TOTP 验证码，无服务器、无账户、无网络访问。
 
 ## 设计
 

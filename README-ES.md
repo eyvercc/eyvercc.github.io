@@ -21,6 +21,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 | Sección | Ruta |
 | :-- | :-- |
 | macOS 27 | [`/p/macos27`](https://eyvercc.github.io/p/macos27/) |
+| Hush | [`/p/hush`](https://eyvercc.github.io/p/hush/) |
 | Perfil | [`/about`](https://eyvercc.github.io/about/) |
 | Archivo | [`/certificates`](https://eyvercc.github.io/certificates/) |
 | Contacto | [`/contact`](https://eyvercc.github.io/contact/) |
@@ -32,6 +33,8 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 <p align="center">
   <img src="./assets/screenshots/work.png" alt="macOS 27" width="900">
 </p>
+
+**[Hush](https://github.com/eyvercc/hush).** Un gestor de contraseñas para Chrome que lo guarda todo en el equipo: registro en un clic, autorrelleno, passkeys y códigos TOTP, sin servidor, cuenta ni acceso a la red.
 
 ## Diseño
 

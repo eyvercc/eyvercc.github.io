@@ -21,6 +21,7 @@ The site is a single static page, with no build step or framework. Each project 
 | Section | Route |
 | :-- | :-- |
 | macOS 27 | [`/p/macos27`](https://eyvercc.github.io/p/macos27/) |
+| Hush | [`/p/hush`](https://eyvercc.github.io/p/hush/) |
 | Profile | [`/about`](https://eyvercc.github.io/about/) |
 | Archive | [`/certificates`](https://eyvercc.github.io/certificates/) |
 | Contact | [`/contact`](https://eyvercc.github.io/contact/) |
@@ -32,6 +33,8 @@ The site is a single static page, with no build step or framework. Each project 
 <p align="center">
   <img src="./assets/screenshots/work.png" alt="macOS 27" width="900">
 </p>
+
+**[Hush](https://github.com/eyvercc/hush).** A password manager for Chrome that keeps everything on the computer: one-click sign-up, autofill, passkeys and TOTP codes, with no server, account or network access.
 
 ## Design
 
