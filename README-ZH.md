@@ -88,7 +88,7 @@ python -m http.server 5500
 
 ## 参与贡献
 
-发现错误或失效的链接？请[提交 issue](https://github.com/eyvercc/eyvercc.github.io/issues)。
+发现错误或失效的链接？请[提交 issue](https://github.com/eyvercc/eyvercc.github.io/issues)。具体方法见 [Contributing](CONTRIBUTING.md)（英文）。如要报告安全漏洞，请按照[安全政策](SECURITY.md)私下提交，切勿公开发 issue。
 
 ## 许可证
 

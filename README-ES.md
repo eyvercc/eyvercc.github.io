@@ -88,7 +88,7 @@ python -m http.server 5500
 
 ## Contribuir
 
-¿Encontraste un error o un enlace roto? [Abre un issue](https://github.com/eyvercc/eyvercc.github.io/issues).
+¿Encontraste un error o un enlace roto? [Abre un issue](https://github.com/eyvercc/eyvercc.github.io/issues). Cómo hacerlo está en [Contributing](CONTRIBUTING.md) (en inglés). Para avisar de una vulnerabilidad, sigue la [política de seguridad](SECURITY.md): en privado, nunca en un issue.
 
 ## Licencia
 
