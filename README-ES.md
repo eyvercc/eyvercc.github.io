@@ -22,6 +22,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 | :-- | :-- |
 | macOS 27 | [`/p/macos27`](https://eyvercc.github.io/p/macos27/) |
 | Hush | [`/p/hush`](https://eyvercc.github.io/p/hush/) |
+| Copal | [`/p/copal`](https://eyvercc.github.io/p/copal/) |
 | Perfil | [`/about`](https://eyvercc.github.io/about/) |
 | Archivo | [`/certificates`](https://eyvercc.github.io/certificates/) |
 | Contacto | [`/contact`](https://eyvercc.github.io/contact/) |
@@ -35,6 +36,8 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 </p>
 
 **[Hush](https://github.com/eyvercc/hush).** Sabe guardar un secreto: un gestor de contraseñas para Chrome que vive en el computador, sin cuenta, servidor ni suscripción. [Web](https://eyvercc.github.io/hush/es/).
+
+**[Copal](https://github.com/eyvercc/copal).** Quédate con el original: una extensión de Chrome que guarda las fotos, los GIF y los vídeos de cualquier página en su mejor calidad, de uno en uno o la página entera en un ZIP. [Web](https://eyvercc.github.io/copal/).
 
 ## Diseño
 
@@ -53,3 +56,7 @@ Después de editar `index.html`, cópialo a `404.html` y a cada carpeta de ruta,
 ## Créditos
 
 Hecho por **eyvercc**. Música del video: «Arena», de KV, CC BY 4.0. Foto del video: Rachel Michetti, CC0.
+
+## Licencia
+
+Código con [licencia MIT](LICENSE). Los textos, el CV, las imágenes y la marca de cada proyecto no están incluidos.

@@ -22,6 +22,7 @@
 | :-- | :-- |
 | macOS 27 | [`/p/macos27`](https://eyvercc.github.io/p/macos27/) |
 | Hush | [`/p/hush`](https://eyvercc.github.io/p/hush/) |
+| Copal | [`/p/copal`](https://eyvercc.github.io/p/copal/) |
 | 个人 | [`/about`](https://eyvercc.github.io/about/) |
 | 档案 | [`/certificates`](https://eyvercc.github.io/certificates/) |
 | 联系 | [`/contact`](https://eyvercc.github.io/contact/) |
@@ -35,6 +36,8 @@
 </p>
 
 **[Hush](https://github.com/eyvercc/hush).** 守得住你的秘密：住在你电脑里的 Chrome 密码管理器，没有账户、服务器和订阅。[网站](https://eyvercc.github.io/hush/)。
+
+**[Copal](https://github.com/eyvercc/copal).** 留住原图：以最佳质量保存任意网页上的照片、GIF 和视频的 Chrome 扩展，可逐个保存，也可将整页打包为 ZIP。[网站](https://eyvercc.github.io/copal/)。
 
 ## 设计
 
@@ -53,3 +56,7 @@ python -m http.server 5500
 ## 致谢
 
 由 **eyvercc** 制作。影片音乐：KV 的 “Arena”，CC BY 4.0。影片照片：Rachel Michetti，CC0。
+
+## 许可证
+
+代码采用 [MIT 许可证](LICENSE)。文字、简历、图片和各项目的品牌不包括在内。

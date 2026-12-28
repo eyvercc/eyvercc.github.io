@@ -22,6 +22,7 @@ The site is a single static page, with no build step or framework. Each project 
 | :-- | :-- |
 | macOS 27 | [`/p/macos27`](https://eyvercc.github.io/p/macos27/) |
 | Hush | [`/p/hush`](https://eyvercc.github.io/p/hush/) |
+| Copal | [`/p/copal`](https://eyvercc.github.io/p/copal/) |
 | Profile | [`/about`](https://eyvercc.github.io/about/) |
 | Archive | [`/certificates`](https://eyvercc.github.io/certificates/) |
 | Contact | [`/contact`](https://eyvercc.github.io/contact/) |
@@ -35,6 +36,8 @@ The site is a single static page, with no build step or framework. Each project 
 </p>
 
 **[Hush](https://github.com/eyvercc/hush).** It can keep a secret: a password manager for Chrome that lives on the computer, with no account, server or subscription. [Website](https://eyvercc.github.io/hush/).
+
+**[Copal](https://github.com/eyvercc/copal).** Keep the original: a Chrome extension that saves the photos, GIFs and videos on any page in their best quality, one by one or the whole page in a ZIP. [Website](https://eyvercc.github.io/copal/).
 
 ## Design
 
@@ -53,3 +56,7 @@ After editing `index.html`, copy it to `404.html` and to every route folder, so 
 ## Credits
 
 Made by **eyvercc**. Music of the film: “Arena” by KV, CC BY 4.0. Photo in the film: Rachel Michetti, CC0.
+
+## License
+
+Code under the [MIT license](LICENSE). The texts, the CV, the pictures and each project's brand are not included.
