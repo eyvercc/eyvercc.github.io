@@ -1,17 +1,27 @@
-<p align="center">
-  <img src="./.github/banner-es.png" alt="Eyver Gomez" width="100%">
-</p>
+<div align="center">
+  <img src="marca/logo/retrato.png" alt="Eyver Gomez" width="96">
+  <h1>Eyver Gomez</h1>
+  <p><strong>Portafolio personal de Eyver Gomez, ingeniero de software centrado en el diseño.</strong></p>
+  <p>Un índice en dos columnas: a la izquierda el nombre y un retrato pixelado; a la derecha la presentación, el contacto y los trabajos. Una página estática en HTML, CSS y JavaScript.</p>
+
+  <p>
+    <img src="https://img.shields.io/badge/platform-Web-333?style=flat-square" alt="Plataformas">
+    <a href="LICENSE"><img src="https://img.shields.io/github/license/eyvercc/eyvercc.github.io?style=flat-square&color=333" alt="Licencia: MIT"></a>
+  </p>
+
+  <p>
+    <a href="https://eyvercc.github.io/">Web</a> ·
+    <a href="#trabajos">Trabajos</a> ·
+    <a href="https://eyvercc.github.io/certificates/">Certificados</a> ·
+    <a href="https://eyvercc.github.io/contact/">Contacto</a> ·
+    <a href="#compilar-desde-el-código">Compilar</a>
+  </p>
+
+  <p><sub><a href="README.md">English</a> · Español · <a href="README-ZH.md">中文</a></sub></p>
+</div>
 
 <p align="center">
-  <b>Portafolio personal de Eyver Gomez, ingeniero de software centrado en el diseño.</b><br>
-  <i>Un índice en dos columnas: a la izquierda el nombre y un retrato pixelado; a la derecha la presentación, el contacto y los trabajos. Una página estática en HTML, CSS y JavaScript.</i><br>
-  <sub><a href="https://eyvercc.github.io/"><b>eyvercc.github.io</b></a></sub>
-</p>
-
-<p align="center"><sub><a href="README.md">English</a> · Español · <a href="README-ZH.md">中文</a></sub></p>
-
-<p align="center">
-  <img src="./assets/screenshots/home.png" alt="Eyver Gomez" width="900">
+  <img src=".github/banner-es.png" alt="Eyver Gomez" width="100%">
 </p>
 
 ## Qué es
@@ -27,23 +37,42 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 | Archivo | [`/certificates`](https://eyvercc.github.io/certificates/) |
 | Contacto | [`/contact`](https://eyvercc.github.io/contact/) |
 
+## Contenido
+
+- [Qué es](#qué-es)
+- [Trabajos](#trabajos)
+- [Capturas](#capturas)
+- [Diseño](#diseño)
+- [Compilar desde el código](#compilar-desde-el-código)
+- [Notas](#notas)
+- [Contribuir](#contribuir)
+- [Licencia](#licencia)
+- [Agradecimientos](#agradecimientos)
+- [Historial de estrellas](#historial-de-estrellas)
+
 ## Trabajos
 
-**[macOS 27](https://github.com/eyvercc/macos27).** Una línea en la terminal da a GNOME en Arch, Ubuntu y Debian el aspecto de macOS 27 Golden Gate: tema, Liquid Glass, dock, una aplicación de notas y un editor de fotos con IA local, con una copia de los ajustes anteriores para volver atrás.
+- **[macOS 27](https://github.com/eyvercc/macos27).** Una línea en la terminal da a GNOME en Arch, Ubuntu y Debian el aspecto de macOS 27 Golden Gate: tema, Liquid Glass, dock, una aplicación de notas y un editor de fotos con IA local, con una copia de los ajustes anteriores para volver atrás.
+- **[Hush](https://github.com/eyvercc/hush).** Sabe guardar un secreto: un gestor de contraseñas para Chrome que vive en el computador, sin cuenta, servidor ni suscripción. [Web](https://eyvercc.github.io/hush/es/).
+- **[Copal](https://github.com/eyvercc/copal).** Quédate con el original: una extensión de Chrome que guarda las fotos, los GIF y los vídeos de cualquier página en su mejor calidad, de uno en uno o la página entera en un ZIP. [Web](https://eyvercc.github.io/copal/).
+
+## Capturas
 
 <p align="center">
-  <img src="./assets/screenshots/work.png" alt="macOS 27" width="900">
+  <img src="assets/screenshots/home.png" alt="El índice, con el retrato pixelado a la izquierda" width="100%">
 </p>
 
-**[Hush](https://github.com/eyvercc/hush).** Sabe guardar un secreto: un gestor de contraseñas para Chrome que vive en el computador, sin cuenta, servidor ni suscripción. [Web](https://eyvercc.github.io/hush/es/).
-
-**[Copal](https://github.com/eyvercc/copal).** Quédate con el original: una extensión de Chrome que guarda las fotos, los GIF y los vídeos de cualquier página en su mejor calidad, de uno en uno o la página entera en un ZIP. [Web](https://eyvercc.github.io/copal/).
+<p align="center">
+  <img src="assets/screenshots/work.png" alt="La entrada de macOS 27, abierta" width="100%">
+</p>
 
 ## Diseño
 
 Inter Medium en un solo tamaño, negro sobre blanco, un gris para el texto secundario y un acento azul, `#1F1FFF`, para los enlaces y la entrada abierta. Dos columnas iguales con 12 px de separación, como un pliego.
 
-## Ejecutarlo en local
+## Compilar desde el código
+
+Sirve cualquier servidor estático:
 
 ```sh
 git clone https://github.com/eyvercc/eyvercc.github.io.git
@@ -51,12 +80,31 @@ cd eyvercc.github.io
 python -m http.server 5500
 ```
 
-Después de editar `index.html`, cópialo a `404.html` y a cada carpeta de ruta, para que todas las URL limpias sirvan la misma página. GitHub Pages publica `main`.
+## Notas
 
-## Créditos
+- No se compila nada: `index.html` es la fuente y el resultado.
+- Después de editar `index.html`, cópialo a `404.html` y a cada carpeta de ruta, para que todas las URL limpias sirvan la misma página.
+- GitHub Pages publica `main`.
 
-Hecho por **eyvercc**. Música del video: «Arena», de KV, CC BY 4.0. Foto del video: Rachel Michetti, CC0.
+## Contribuir
+
+¿Encontraste un error o un enlace roto? [Abre un issue](https://github.com/eyvercc/eyvercc.github.io/issues).
 
 ## Licencia
 
 Código con [licencia MIT](LICENSE). Los textos, el CV, las imágenes y la marca de cada proyecto no están incluidos.
+
+## Agradecimientos
+
+- Música del video: «Arena», de KV, CC BY 4.0.
+- Foto del video: Rachel Michetti, CC0.
+
+## Historial de estrellas
+
+<a href="https://www.star-history.com/?repos=eyvercc%2Feyvercc.github.io&type=date&legend=bottom-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eyvercc/eyvercc.github.io&type=date&theme=dark&legend=bottom-right" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=eyvercc/eyvercc.github.io&type=date&legend=bottom-right" />
+   <img alt="Historial de estrellas" src="https://api.star-history.com/chart?repos=eyvercc/eyvercc.github.io&type=date&legend=bottom-right" />
+ </picture>
+</a>

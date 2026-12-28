@@ -1,17 +1,27 @@
-<p align="center">
-  <img src="./.github/banner-en.png" alt="Eyver Gomez" width="100%">
-</p>
+<div align="center">
+  <img src="marca/logo/retrato.png" alt="Eyver Gomez" width="96">
+  <h1>Eyver Gomez</h1>
+  <p><strong>Personal portfolio of Eyver Gomez, design-driven software engineer.</strong></p>
+  <p>A two-column index: the name and a pixel portrait on the left; the introduction, contact and work on the right. One static page in HTML, CSS and JavaScript.</p>
+
+  <p>
+    <img src="https://img.shields.io/badge/platform-Web-333?style=flat-square" alt="Platforms">
+    <a href="LICENSE"><img src="https://img.shields.io/github/license/eyvercc/eyvercc.github.io?style=flat-square&color=333" alt="License: MIT"></a>
+  </p>
+
+  <p>
+    <a href="https://eyvercc.github.io/">Website</a> ·
+    <a href="#work">Work</a> ·
+    <a href="https://eyvercc.github.io/certificates/">Certificates</a> ·
+    <a href="https://eyvercc.github.io/contact/">Contact</a> ·
+    <a href="#building-from-source">Building from source</a>
+  </p>
+
+  <p><sub>English · <a href="README-ES.md">Español</a> · <a href="README-ZH.md">中文</a></sub></p>
+</div>
 
 <p align="center">
-  <b>Personal portfolio of Eyver Gomez, design-driven software engineer.</b><br>
-  <i>A two-column index: the name and a pixel portrait on the left; the introduction, contact and work on the right. One static page in HTML, CSS and JavaScript.</i><br>
-  <sub><a href="https://eyvercc.github.io/"><b>eyvercc.github.io</b></a></sub>
-</p>
-
-<p align="center"><sub>English · <a href="README-ES.md">Español</a> · <a href="README-ZH.md">中文</a></sub></p>
-
-<p align="center">
-  <img src="./assets/screenshots/home.png" alt="Eyver Gomez" width="900">
+  <img src=".github/banner-en.png" alt="Eyver Gomez" width="100%">
 </p>
 
 ## What it is
@@ -27,23 +37,42 @@ The site is a single static page, with no build step or framework. Each project 
 | Archive | [`/certificates`](https://eyvercc.github.io/certificates/) |
 | Contact | [`/contact`](https://eyvercc.github.io/contact/) |
 
+## Table of contents
+
+- [What it is](#what-it-is)
+- [Work](#work)
+- [Screenshots](#screenshots)
+- [Design](#design)
+- [Building from source](#building-from-source)
+- [Notes](#notes)
+- [Contributing](#contributing)
+- [License](#license)
+- [Acknowledgements](#acknowledgements)
+- [Star History](#star-history)
+
 ## Work
 
-**[macOS 27](https://github.com/eyvercc/macos27).** One line in the terminal gives GNOME on Arch, Ubuntu and Debian the look of macOS 27 Golden Gate: theme, Liquid Glass, dock, a notes app and a photo editor with local AI, with a copy of the old settings to go back.
+- **[macOS 27](https://github.com/eyvercc/macos27).** One line in the terminal gives GNOME on Arch, Ubuntu and Debian the look of macOS 27 Golden Gate: theme, Liquid Glass, dock, a notes app and a photo editor with local AI, with a copy of the old settings to go back.
+- **[Hush](https://github.com/eyvercc/hush).** It can keep a secret: a password manager for Chrome that lives on the computer, with no account, server or subscription. [Website](https://eyvercc.github.io/hush/).
+- **[Copal](https://github.com/eyvercc/copal).** Keep the original: a Chrome extension that saves the photos, GIFs and videos on any page in their best quality, one by one or the whole page in a ZIP. [Website](https://eyvercc.github.io/copal/).
+
+## Screenshots
 
 <p align="center">
-  <img src="./assets/screenshots/work.png" alt="macOS 27" width="900">
+  <img src="assets/screenshots/home.png" alt="The index, with the pixel portrait on the left" width="100%">
 </p>
 
-**[Hush](https://github.com/eyvercc/hush).** It can keep a secret: a password manager for Chrome that lives on the computer, with no account, server or subscription. [Website](https://eyvercc.github.io/hush/).
-
-**[Copal](https://github.com/eyvercc/copal).** Keep the original: a Chrome extension that saves the photos, GIFs and videos on any page in their best quality, one by one or the whole page in a ZIP. [Website](https://eyvercc.github.io/copal/).
+<p align="center">
+  <img src="assets/screenshots/work.png" alt="The macOS 27 entry, open" width="100%">
+</p>
 
 ## Design
 
 Inter Medium at one size, black on white, a grey for secondary text and one blue accent, `#1F1FFF`, for links and the open entry. Two equal columns with a 12 px gutter, like a folded sheet.
 
-## Run it locally
+## Building from source
+
+Any static server works:
 
 ```sh
 git clone https://github.com/eyvercc/eyvercc.github.io.git
@@ -51,12 +80,31 @@ cd eyvercc.github.io
 python -m http.server 5500
 ```
 
-After editing `index.html`, copy it to `404.html` and to every route folder, so each clean URL serves the same page. GitHub Pages publishes `main`.
+## Notes
 
-## Credits
+- There is no build step: `index.html` is the source and the result.
+- After editing `index.html`, copy it to `404.html` and to every route folder, so each clean URL serves the same page.
+- GitHub Pages publishes `main`.
 
-Made by **eyvercc**. Music of the film: “Arena” by KV, CC BY 4.0. Photo in the film: Rachel Michetti, CC0.
+## Contributing
+
+Found a mistake or a broken link? [Open an issue](https://github.com/eyvercc/eyvercc.github.io/issues).
 
 ## License
 
 Code under the [MIT license](LICENSE). The texts, the CV, the pictures and each project's brand are not included.
+
+## Acknowledgements
+
+- Music of the film: “Arena” by KV, CC BY 4.0.
+- Photo in the film: Rachel Michetti, CC0.
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=eyvercc%2Feyvercc.github.io&type=date&legend=bottom-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eyvercc/eyvercc.github.io&type=date&theme=dark&legend=bottom-right" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=eyvercc/eyvercc.github.io&type=date&legend=bottom-right" />
+   <img alt="Star History" src="https://api.star-history.com/chart?repos=eyvercc/eyvercc.github.io&type=date&legend=bottom-right" />
+ </picture>
+</a>

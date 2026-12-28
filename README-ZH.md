@@ -1,17 +1,27 @@
-<p align="center">
-  <img src="./.github/banner-zh.png" alt="Eyver Gomez" width="100%">
-</p>
+<div align="center">
+  <img src="marca/logo/retrato.png" alt="Eyver Gomez" width="96">
+  <h1>Eyver Gomez</h1>
+  <p><strong>Eyver Gomez 的个人作品集，一位注重设计的软件工程师。</strong></p>
+  <p>两栏索引：左侧是姓名和像素肖像，右侧是介绍、联系方式和作品。一个由 HTML、CSS 和 JavaScript 构成的静态页面。</p>
+
+  <p>
+    <img src="https://img.shields.io/badge/platform-Web-333?style=flat-square" alt="平台">
+    <a href="LICENSE"><img src="https://img.shields.io/github/license/eyvercc/eyvercc.github.io?style=flat-square&color=333" alt="许可证: MIT"></a>
+  </p>
+
+  <p>
+    <a href="https://eyvercc.github.io/">网站</a> ·
+    <a href="#作品">作品</a> ·
+    <a href="https://eyvercc.github.io/certificates/">证书</a> ·
+    <a href="https://eyvercc.github.io/contact/">联系</a> ·
+    <a href="#从源码构建">从源码构建</a>
+  </p>
+
+  <p><sub><a href="README.md">English</a> · <a href="README-ES.md">Español</a> · 中文</sub></p>
+</div>
 
 <p align="center">
-  <b>Eyver Gomez 的个人作品集，一位注重设计的软件工程师。</b><br>
-  <i>两栏索引：左侧是姓名和像素肖像，右侧是介绍、联系方式和作品。一个由 HTML、CSS 和 JavaScript 构成的静态页面。</i><br>
-  <sub><a href="https://eyvercc.github.io/"><b>eyvercc.github.io</b></a></sub>
-</p>
-
-<p align="center"><sub><a href="README.md">English</a> · <a href="README-ES.md">Español</a> · 中文</sub></p>
-
-<p align="center">
-  <img src="./assets/screenshots/home.png" alt="Eyver Gomez" width="900">
+  <img src=".github/banner-zh.png" alt="Eyver Gomez" width="100%">
 </p>
 
 ## 简介
@@ -27,23 +37,42 @@
 | 档案 | [`/certificates`](https://eyvercc.github.io/certificates/) |
 | 联系 | [`/contact`](https://eyvercc.github.io/contact/) |
 
+## 目录
+
+- [简介](#简介)
+- [作品](#作品)
+- [截图](#截图)
+- [设计](#设计)
+- [从源码构建](#从源码构建)
+- [说明](#说明)
+- [参与贡献](#参与贡献)
+- [许可证](#许可证)
+- [致谢](#致谢)
+- [Star 历史](#star-历史)
+
 ## 作品
 
-**[macOS 27](https://github.com/eyvercc/macos27).** 在终端输入一行命令，让 Arch、Ubuntu 和 Debian 上的 GNOME 拥有 macOS 27 Golden Gate 外观：主题、Liquid Glass、程序坞、笔记应用和本地 AI 照片编辑器，并备份原有设置以便恢复。
+- **[macOS 27](https://github.com/eyvercc/macos27).** 在终端输入一行命令，让 Arch、Ubuntu 和 Debian 上的 GNOME 拥有 macOS 27 Golden Gate 外观：主题、Liquid Glass、程序坞、笔记应用和本地 AI 照片编辑器，并备份原有设置以便恢复。
+- **[Hush](https://github.com/eyvercc/hush).** 守得住你的秘密：住在你电脑里的 Chrome 密码管理器，没有账户、服务器和订阅。[网站](https://eyvercc.github.io/hush/)。
+- **[Copal](https://github.com/eyvercc/copal).** 留住原图：以最佳质量保存任意网页上的照片、GIF 和视频的 Chrome 扩展，可逐个保存，也可将整页打包为 ZIP。[网站](https://eyvercc.github.io/copal/)。
+
+## 截图
 
 <p align="center">
-  <img src="./assets/screenshots/work.png" alt="macOS 27" width="900">
+  <img src="assets/screenshots/home.png" alt="索引页，左侧为像素肖像" width="100%">
 </p>
 
-**[Hush](https://github.com/eyvercc/hush).** 守得住你的秘密：住在你电脑里的 Chrome 密码管理器，没有账户、服务器和订阅。[网站](https://eyvercc.github.io/hush/)。
-
-**[Copal](https://github.com/eyvercc/copal).** 留住原图：以最佳质量保存任意网页上的照片、GIF 和视频的 Chrome 扩展，可逐个保存，也可将整页打包为 ZIP。[网站](https://eyvercc.github.io/copal/)。
+<p align="center">
+  <img src="assets/screenshots/work.png" alt="展开的 macOS 27 条目" width="100%">
+</p>
 
 ## 设计
 
 单一字号的 Inter Medium，白底黑字，灰色用于次要文字，蓝色 `#1F1FFF` 用于链接和展开的条目。两栏等宽，间距 12 像素。
 
-## 本地运行
+## 从源码构建
+
+任何静态服务器都可以：
 
 ```sh
 git clone https://github.com/eyvercc/eyvercc.github.io.git
@@ -51,12 +80,31 @@ cd eyvercc.github.io
 python -m http.server 5500
 ```
 
-修改 `index.html` 后，请复制到 `404.html` 和各路径文件夹，使所有网址显示同一页面。GitHub Pages 发布 `main` 分支。
+## 说明
 
-## 致谢
+- 无需构建：`index.html` 既是源文件也是成品。
+- 修改 `index.html` 后，请复制到 `404.html` 和各路径文件夹，使所有网址显示同一页面。
+- GitHub Pages 发布 `main` 分支。
 
-由 **eyvercc** 制作。影片音乐：KV 的 “Arena”，CC BY 4.0。影片照片：Rachel Michetti，CC0。
+## 参与贡献
+
+发现错误或失效的链接？请[提交 issue](https://github.com/eyvercc/eyvercc.github.io/issues)。
 
 ## 许可证
 
 代码采用 [MIT 许可证](LICENSE)。文字、简历、图片和各项目的品牌不包括在内。
+
+## 致谢
+
+- 影片音乐：KV 的 “Arena”，CC BY 4.0。
+- 影片照片：Rachel Michetti，CC0。
+
+## Star 历史
+
+<a href="https://www.star-history.com/?repos=eyvercc%2Feyvercc.github.io&type=date&legend=bottom-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eyvercc/eyvercc.github.io&type=date&theme=dark&legend=bottom-right" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=eyvercc/eyvercc.github.io&type=date&legend=bottom-right" />
+   <img alt="Star 历史" src="https://api.star-history.com/chart?repos=eyvercc/eyvercc.github.io&type=date&legend=bottom-right" />
+ </picture>
+</a>
