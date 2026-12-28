@@ -97,6 +97,7 @@ Código con [licencia MIT](LICENSE). Los textos, el CV, las imágenes y la marca
 ## Agradecimientos
 
 - Música del video: «Arena», de KV, CC BY 4.0.
+- Música del video de Copal: [«Magnitude»](https://freemusicarchive.org/music/beat-mekanik/single/magnitude-1/), de Beat Mekanik, CC BY 4.0, editada y mezclada.
 - Foto del video: Rachel Michetti, CC0.
 
 ## Historial de estrellas

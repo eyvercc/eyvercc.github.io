@@ -97,6 +97,7 @@ python -m http.server 5500
 ## 致谢
 
 - 影片音乐：KV 的 “Arena”，CC BY 4.0。
+- Copal 影片音乐：Beat Mekanik 的 [“Magnitude”](https://freemusicarchive.org/music/beat-mekanik/single/magnitude-1/)，CC BY 4.0，经剪辑和混音。
 - 影片照片：Rachel Michetti，CC0。
 
 ## Star 历史

@@ -97,6 +97,7 @@ Code under the [MIT license](LICENSE). The texts, the CV, the pictures and each 
 ## Acknowledgements
 
 - Music of the film: “Arena” by KV, CC BY 4.0.
+- Music of the Copal film: [“Magnitude”](https://freemusicarchive.org/music/beat-mekanik/single/magnitude-1/) by Beat Mekanik, CC BY 4.0, edited and mixed.
 - Photo in the film: Rachel Michetti, CC0.
 
 ## Star History
