@@ -34,7 +34,7 @@
   <img src="./assets/screenshots/work.png" alt="macOS 27" width="900">
 </p>
 
-**[Hush](https://github.com/eyvercc/hush).** 一款把所有数据保存在本机的 Chrome 密码管理器：一键注册、自动填充、通行密钥和 TOTP 验证码，无服务器、无账户、无网络访问。
+**[Hush](https://github.com/eyvercc/hush).** 守得住你的秘密：住在你电脑里的 Chrome 密码管理器，没有账户、服务器和订阅。[网站](https://eyvercc.github.io/hush/)。
 
 ## 设计
 

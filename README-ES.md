@@ -34,7 +34,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
   <img src="./assets/screenshots/work.png" alt="macOS 27" width="900">
 </p>
 
-**[Hush](https://github.com/eyvercc/hush).** Un gestor de contraseñas para Chrome que lo guarda todo en el equipo: registro en un clic, autorrelleno, passkeys y códigos TOTP, sin servidor, cuenta ni acceso a la red.
+**[Hush](https://github.com/eyvercc/hush).** Sabe guardar un secreto: un gestor de contraseñas para Chrome que vive en el computador, sin cuenta, servidor ni suscripción. [Web](https://eyvercc.github.io/hush/es/).
 
 ## Diseño
 

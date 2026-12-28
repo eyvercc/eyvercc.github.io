@@ -34,7 +34,7 @@ The site is a single static page, with no build step or framework. Each project 
   <img src="./assets/screenshots/work.png" alt="macOS 27" width="900">
 </p>
 
-**[Hush](https://github.com/eyvercc/hush).** A password manager for Chrome that keeps everything on the computer: one-click sign-up, autofill, passkeys and TOTP codes, with no server, account or network access.
+**[Hush](https://github.com/eyvercc/hush).** It can keep a secret: a password manager for Chrome that lives on the computer, with no account, server or subscription. [Website](https://eyvercc.github.io/hush/).
 
 ## Design
 
