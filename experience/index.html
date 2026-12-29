@@ -87,6 +87,11 @@
   .slide { flex: 0 0 100%; height: 100%; scroll-snap-align: start; position: relative; display: flex; align-items: center; justify-content: center; }
   .slide img, .slide video { width: 100%; height: 100%; object-fit: cover; display: block; }
   .slide video { cursor: pointer; }
+  .play { position: absolute; inset: 0; margin: auto; width: 84px; height: 84px; padding: 0; border: 0; border-radius: 50%; background: rgb(0 0 0 / .62); color: #fff; cursor: pointer; display: grid; place-items: center; animation: play 1.5s ease-in-out infinite; }
+  .play svg { width: 40px; height: 40px; margin-left: 5px; fill: currentColor; }
+  .play:hover, .play:focus-visible { animation: none; background: rgb(0 0 0 / .8); }
+  .play:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  @keyframes play { 50% { opacity: .18; transform: scale(.94); } }
   .slide.contain img { object-fit: contain; padding: 14px 14px 40px; cursor: zoom-in; }
   .nav-btns { position: absolute; left: 50%; bottom: 4px; transform: translateX(-50%); display: flex; z-index: 2; color: #fff; }
   .nav-btns.on-light { color: #111; }
@@ -558,18 +563,26 @@
   // Con «reducir movimiento» no arranca solo y lleva los controles del navegador.
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let silent = false;
+  const hint = document.createElement('button');
+  hint.type = 'button';
+  hint.className = 'play';
+  hint.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
   const sound = (video) => {
+    hint.remove();
     video.muted = silent;
     video.play().catch(e => {
-      // Al llegar por un enlace directo el navegador no deja sonar: va mudo hasta el primer clic.
+      // Al llegar por un enlace directo el navegador no deja sonar: va mudo, con un play que parpadea y lo empieza de nuevo con sonido.
       if (e.name !== 'NotAllowedError' || video !== activeVideo) return;
       video.muted = true;
+      hint.setAttribute('aria-label', html.lang === 'es' ? 'Reproducir con sonido' : 'Play with sound');
+      video.after(hint);
       video.play().catch(() => {});
     });
   };
   const playVideo = (video) => {
     if (activeVideo && activeVideo !== video) activeVideo.pause();
     activeVideo = video;
+    hint.remove();
     if (video && !calm) sound(video);
   };
   // Fuera de la vista, o con la pestaña oculta, ni suena ni gasta batería.
@@ -585,9 +598,11 @@
     seen.observe(activeVideo);
   });
   document.addEventListener('click', ({ target }) => {
-    if (!activeVideo || calm) return;
-    if (target === activeVideo) silent = !activeVideo.muted;
-    activeVideo.muted = silent;
+    if (!activeVideo || calm || (target !== activeVideo && !hint.contains(target))) return;
+    if (hint.isConnected) {
+      activeVideo.currentTime = 0;
+      sound(activeVideo);
+    } else activeVideo.muted = silent = !activeVideo.muted;
   });
   const navLinks = [...document.querySelectorAll('.nav a[data-group]')];
   const toggle = (item, { scroll = false } = {}) => {
