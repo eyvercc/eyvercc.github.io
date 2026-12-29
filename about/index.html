@@ -13,7 +13,7 @@
     'voice-studio': 'https://voicestudioes.web.app/', fanlou: 'https://fanlou.web.app/', sereno: 'https://serenoya.web.app/',
     telstar: old + 'telstar/', talktype: old + 'talktype/', editstyles: old + 'editstyles/', keepit: '/copal/', bonpland: '/p/bisel/', macos27: '/p/bisel/',
   };
-  const [, card, name, rest] = location.pathname.match(/^\/(p\/)?([\w-]+)\/?(.*)$/) || [], to = name === 'bisel' && !card ? '/p/bisel/' : webs[name];
+  const [, card, name, rest] = location.pathname.match(/^\/(p\/)?([\w-]+)\/?(.*)$/) || [], to = name === 'bisel' && !card ? '/p/bisel/' : card && name === 'monad' ? '' : webs[name];
   if (to) location.replace(to + ((card || to[0] === '/' ? '' : rest) || (to.startsWith(old) ? 'index.html' : '')) + location.search + location.hash);
 })();
 </script>
@@ -190,7 +190,7 @@
       </button>
       <div class="panel" inert id="p-bisel"><div class="inner"><div class="body">
         <div class="slider"><div class="track">
-          <div class="slide"><video src="assets/work/bisel/video.mp4?v=4" poster="assets/work/bisel/video.webp?v=4" muted loop playsinline disablepictureinpicture preload="none" aria-label="Bisel: one line in the terminal gives a Linux desktop the macOS 27 Golden Gate look"></video></div>
+          <div class="slide"><video src="assets/work/bisel/video.mp4?v=5" poster="assets/work/bisel/video.webp?v=5" muted loop playsinline disablepictureinpicture preload="none" aria-label="Bisel: one line in the terminal gives a Linux desktop the macOS 27 Golden Gate look"></video></div>
           <div class="slide contain"><img src="assets/work/bisel/desktop.gif" alt="Bisel: the system menu, the Control Center and the change to dark" loading="lazy" decoding="async"></div>
           <div class="slide contain"><img src="assets/work/bisel/glass.gif" alt="Bisel: Liquid Glass and tinted icons in Settings" loading="lazy" decoding="async"></div>
           <div class="slide contain"><img src="assets/work/bisel/photos.gif" alt="Bisel: removing an object from a picture in Photos" loading="lazy" decoding="async"></div>
@@ -231,7 +231,7 @@
       </button>
       <div class="panel" inert id="p-hush"><div class="inner"><div class="body">
         <div class="slider"><div class="track">
-          <div class="slide"><video src="assets/work/hush/video.mp4" poster="assets/work/hush/video.webp" muted loop playsinline disablepictureinpicture preload="none" aria-label="Hush: a password manager for Chrome that keeps quiet"></video></div>
+          <div class="slide"><video src="assets/work/hush/video.mp4?v=2" poster="assets/work/hush/video.webp?v=2" muted loop playsinline disablepictureinpicture preload="none" aria-label="Hush: a password manager for Chrome that keeps quiet"></video></div>
           <div class="slide"><img src="assets/work/hush/registro.webp" alt="Hush: one click makes the password, fills it in and saves it" loading="lazy" decoding="async"></div>
           <div class="slide"><img src="assets/work/hush/desbloqueo.webp" alt="Hush closes its eyes while the master password is typed" loading="lazy" decoding="async"></div>
           <div class="slide"><img src="assets/work/hush/landing.webp" alt="The Hush website, with a volume control that turns the noise down" loading="lazy" decoding="async"></div>
@@ -262,7 +262,7 @@
       </button>
       <div class="panel" inert id="p-copal"><div class="inner"><div class="body">
         <div class="slider"><div class="track">
-          <div class="slide"><video src="assets/work/copal/video.mp4?v=3" poster="assets/work/copal/video.webp?v=3" muted loop playsinline disablepictureinpicture preload="none" aria-label="Copal: keep the original photo, GIF or video of any page"></video></div>
+          <div class="slide"><video src="assets/work/copal/video.mp4?v=4" poster="assets/work/copal/video.webp?v=4" muted loop playsinline disablepictureinpicture preload="none" aria-label="Copal: keep the original photo, GIF or video of any page"></video></div>
           <div class="slide"><img src="assets/work/copal/panel.webp" alt="The Copal panel: a whole page saved in a ZIP, a channel sorted by views and the open video" loading="lazy" decoding="async"></div>
           <div class="slide"><img src="assets/work/copal/demo.webp" alt="Copal filters a Wikimedia Commons gallery by JPG, picks ten photos and saves them in one ZIP" loading="lazy" decoding="async"></div>
         </div></div>
@@ -293,7 +293,7 @@
       </button>
       <div class="panel" inert id="p-jay"><div class="inner"><div class="body">
         <div class="slider"><div class="track">
-          <div class="slide"><video src="assets/work/jay/video.mp4?v=5" poster="assets/work/jay/video.webp?v=5" muted loop playsinline disablepictureinpicture preload="none" aria-label="Jay: a Chrome extension that gathers, opens and unpacks"></video></div>
+          <div class="slide"><video src="assets/work/jay/video.mp4?v=6" poster="assets/work/jay/video.webp?v=6" muted loop playsinline disablepictureinpicture preload="none" aria-label="Jay: a Chrome extension that gathers, opens and unpacks"></video></div>
           <div class="slide"><img src="assets/work/jay/recoger.webp?v=2" alt="Jay swallows the links of every open tab" loading="lazy" decoding="async"></div>
           <div class="slide"><img src="assets/work/jay/soltar.webp?v=2" alt="Jay opens its wing and the links fly out as tabs" loading="lazy" decoding="async"></div>
           <div class="slide"><img src="assets/work/jay/abrir.webp?v=2" alt="Jay cracks an acorn and an extension comes out as a ZIP" loading="lazy" decoding="async"></div>
@@ -325,9 +325,9 @@
       </button>
       <div class="panel" inert id="p-avow"><div class="inner"><div class="body">
         <div class="slider"><div class="track">
-          <div class="slide"><video src="assets/work/avow/video.mp4?v=2" poster="assets/work/avow/video.webp?v=2" muted loop playsinline disablepictureinpicture preload="none" aria-label="Avow: a voice studio that redoes only the line you change"></video></div>
-          <div class="slide"><video src="assets/work/avow/frase.mp4?v=2" poster="assets/work/avow/frase.webp?v=2" muted loop playsinline disablepictureinpicture preload="none" aria-label="The v of Avow cuts the wrong line and a new one takes its place"></video></div>
-          <div class="slide"><video src="assets/work/avow/voces.mp4?v=2" poster="assets/work/avow/voces.webp?v=2" muted loop playsinline disablepictureinpicture preload="none" aria-label="Choosing a voice, and cloning one on a laptop"></video></div>
+          <div class="slide"><video src="assets/work/avow/video.mp4?v=3" poster="assets/work/avow/video.webp?v=3" muted loop playsinline disablepictureinpicture preload="none" aria-label="Avow: a voice studio that redoes only the line you change"></video></div>
+          <div class="slide"><video src="assets/work/avow/frase.mp4?v=3" poster="assets/work/avow/frase.webp?v=3" muted loop playsinline disablepictureinpicture preload="none" aria-label="The v of Avow cuts the wrong line and a new one takes its place"></video></div>
+          <div class="slide"><video src="assets/work/avow/voces.mp4?v=3" poster="assets/work/avow/voces.webp?v=3" muted loop playsinline disablepictureinpicture preload="none" aria-label="Choosing a voice, and cloning one on a laptop"></video></div>
         </div></div>
         <div class="text">
           <p class="es"><strong>Dilo como tuyo.</strong> Un estudio de voz que funciona como un chat: escribes el guion, eliges una voz y escuchas.</p>
@@ -345,6 +345,34 @@
           <a href="https://avowpro.web.app/#film" target="_blank" rel="noopener"><span class="es">Ver el video con sonido ↗</span><span class="en">Watch the film with sound ↗</span></a>
           <a href="https://github.com/eyvercc/avow/releases/latest" target="_blank" rel="noopener"><span class="es">Descargar ↗</span><span class="en">Download ↗</span></a>
           <a href="https://github.com/eyvercc/avow" target="_blank" rel="noopener"><span class="es">Código ↗</span><span class="en">Code ↗</span></a>
+        </div>
+      </div></div></div>
+    </article>
+
+    <article class="item" id="monad" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-monad">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 06:</span><span>Monad</span></span>
+        <span class="tag"><span class="es">(App para entrenadores, web)</span><span class="en">(Coaching app, web)</span></span>
+      </button>
+      <div class="panel" inert id="p-monad"><div class="inner"><div class="body">
+        <div class="slider"><div class="track">
+          <div class="slide"><video src="assets/work/monad/video.mp4" poster="assets/work/monad/video.webp" muted loop playsinline disablepictureinpicture preload="none" aria-label="Monad: an ad for coaches about getting their Sundays back"></video></div>
+        </div></div>
+        <div class="text">
+          <p class="es"><strong>Recupera tus domingos.</strong> Monad es una app para entrenadores de fuerza y nutrición: escribes la semana de cada atleta, la publicas y la abre en su teléfono.</p>
+          <p class="es">Cada serie vuelve con su esfuerzo y su video. Ves quién entrenó, quién se saltó el lunes y a quién escribirle hoy. En el gimnasio funciona sin conexión y se pone al día cuando vuelve la señal.</p>
+          <p class="es">También lleva los bloques, las competencias, el chat y la nutrición, con registro de comidas por foto o nota de voz. Si tus programas están en Excel, los importas.</p>
+          <p class="es">Paga el entrenador; para sus atletas es gratis. Se empieza con una llamada de 15 minutos y 7 días de prueba. El código es privado.</p>
+          <p class="en"><strong>Get your Sundays back.</strong> Monad is an app for strength and nutrition coaches: you write each athlete’s week, publish it, and they open it on their phone.</p>
+          <p class="en">Every set comes back with its effort and its video. You see who trained, who missed Monday and who to write to today. It works offline at the gym and catches up when the signal returns.</p>
+          <p class="en">It also handles training blocks, meets, chat and nutrition, with meals logged from a photo or a voice note. If your programs live in Excel, you import them.</p>
+          <p class="en">The coach pays; it is free for their athletes. It starts with a 15-minute call and a 7-day trial. The code is private.</p>
+          <div class="chips"><span>JavaScript</span><span>Vite</span><span>PWA</span><span>Firebase</span><span>Cloudflare Workers</span><span>Gemini</span></div>
+        </div>
+        <div class="links">
+          <a class="red" href="https://monad.lat/" target="_blank" rel="noopener"><span class="es">Abrir Monad ↗</span><span class="en">Open Monad ↗</span></a>
+          <a href="https://monad.lat/?demo=coach" target="_blank" rel="noopener"><span class="es">Probar la demo ↗</span><span class="en">Try the demo ↗</span></a>
+          <a href="https://monad.lat/planes" target="_blank" rel="noopener"><span class="es">Ver planes ↗</span><span class="en">See plans ↗</span></a>
         </div>
       </div></div></div>
     </article>

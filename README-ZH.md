@@ -35,6 +35,7 @@
 | Copal | [`/p/copal`](https://eyver.top/p/copal/) |
 | Jay | [`/p/jay`](https://eyver.top/p/jay/) |
 | Avow | [`/p/avow`](https://eyver.top/p/avow/) |
+| Monad | [`/p/monad`](https://eyver.top/p/monad/) |
 | 个人 | [`/about`](https://eyver.top/about/) |
 | 档案 | [`/certificates`](https://eyver.top/certificates/) |
 | 联系 | [`/contact`](https://eyver.top/contact/) |
@@ -59,6 +60,7 @@
 - **[Copal](https://github.com/eyvercc/copal).** 留住原图：以最佳质量保存任意网页上的照片、GIF 和视频的 Chrome 扩展，可逐个保存，也可将整页打包为 ZIP。[网站](https://eyver.top/copal/)。
 - **[Jay](https://github.com/eyvercc/jay).** 所有链接，尽在羽翼之下：一款 Chrome 扩展，可复制所有标签页的链接、一次打开多个链接，并将扩展保存为 ZIP 或 CRX。[网站](https://eyver.top/jay/)。
 - **[Avow](https://github.com/eyvercc/avow).** 说出来，就是你的：像聊天一样使用的配音工作室，在浏览器里克隆你的声音，只重做你修改的那一句。[网站](https://avowpro.web.app/)。
+- **[Monad](https://monad.lat/)。** 把周日还给你：面向力量与营养教练的应用，写好每位运动员的一周计划并发布，每一组训练都会带着用力程度和视频返回。代码不公开。
 
 ## 截图
 
@@ -102,6 +104,7 @@ python -m http.server 5500
 
 - 影片音乐：KV 的 “Arena”，CC BY 4.0。
 - Copal 影片音乐：Beat Mekanik 的 [“Magnitude”](https://freemusicarchive.org/music/beat-mekanik/single/magnitude-1/)，CC BY 4.0，经剪辑和混音。
+- Monad 影片音乐：Beat Mekanik 的 [“Life is Good”](https://freemusicarchive.org/music/beat-mekanik/single/life-is-good/)，CC BY 4.0，经剪辑和混音。
 - 影片照片：Rachel Michetti，CC0。
 
 ## Star 历史

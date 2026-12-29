@@ -35,6 +35,7 @@ The site is a single static page, with no build step or framework. Each project 
 | Copal | [`/p/copal`](https://eyver.top/p/copal/) |
 | Jay | [`/p/jay`](https://eyver.top/p/jay/) |
 | Avow | [`/p/avow`](https://eyver.top/p/avow/) |
+| Monad | [`/p/monad`](https://eyver.top/p/monad/) |
 | Profile | [`/about`](https://eyver.top/about/) |
 | Archive | [`/certificates`](https://eyver.top/certificates/) |
 | Contact | [`/contact`](https://eyver.top/contact/) |
@@ -59,6 +60,7 @@ The site is a single static page, with no build step or framework. Each project 
 - **[Copal](https://github.com/eyvercc/copal).** Keep the original: a Chrome extension that saves the photos, GIFs and videos on any page in their best quality, one by one or the whole page in a ZIP. [Website](https://eyver.top/copal/).
 - **[Jay](https://github.com/eyvercc/jay).** Every link under one wing: a Chrome extension that copies the links of all your tabs, opens many at once and saves extensions as ZIP or CRX. [Website](https://eyver.top/jay/).
 - **[Avow](https://github.com/eyvercc/avow).** Say it as your own: a voice studio that works like a chat, clones your voice inside the browser and redoes only the line you change. [Website](https://avowpro.web.app/).
+- **[Monad](https://monad.lat/).** Get your Sundays back: an app for strength and nutrition coaches to write each athlete's week, publish it and see every set come back with its effort and its video. The code is private.
 
 ## Screenshots
 
@@ -102,6 +104,7 @@ Code under the [MIT license](LICENSE). The texts, the CV, the pictures and each 
 
 - Music of the film: “Arena” by KV, CC BY 4.0.
 - Music of the Copal film: [“Magnitude”](https://freemusicarchive.org/music/beat-mekanik/single/magnitude-1/) by Beat Mekanik, CC BY 4.0, edited and mixed.
+- Music of the Monad film: [“Life is Good”](https://freemusicarchive.org/music/beat-mekanik/single/life-is-good/) by Beat Mekanik, CC BY 4.0, edited and mixed.
 - Photo in the film: Rachel Michetti, CC0.
 
 ## Star History
