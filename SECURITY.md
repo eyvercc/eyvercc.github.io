@@ -4,7 +4,7 @@ The site is a static page: no accounts, no forms and no server of its own. The o
 
 ## Supported Versions
 
-Only what is published now at [eyvercc.github.io](https://eyvercc.github.io/), which is the `main` branch. There are no older versions to keep.
+Only what is published now at [eyver.top](https://eyver.top/), which is the `main` branch. There are no older versions to keep.
 
 ## Reporting a Vulnerability
 

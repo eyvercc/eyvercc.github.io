@@ -5,12 +5,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EYVER GOMEZ</title>
+<script>
+// eyver.top served other webs before: their addresses keep working, with whatever follows the name.
+(() => {
+  const old = 'https://eyverop.github.io/', webs = { __proto__: null,
+    monad: 'https://monad.lat/', facegate: 'https://facegateid.web.app/', offtune: 'https://offtunefm.web.app/', checkout: 'https://checkoutya.web.app/',
+    'voice-studio': 'https://voicestudioes.web.app/', fanlou: 'https://fanlou.web.app/', sereno: 'https://serenoya.web.app/',
+    telstar: old + 'telstar/', talktype: old + 'talktype/', editstyles: old + 'editstyles/', keepit: '/copal/', bonpland: '/p/macos27/',
+  };
+  const [, card, name, rest] = location.pathname.match(/^\/(p\/)?([\w-]+)\/?(.*)$/) || [], to = name === 'macos27' && !card ? '/p/macos27/' : webs[name];
+  if (to) location.replace(to + (card || to[0] === '/' ? '' : rest) + location.search + location.hash);
+})();
+</script>
 <meta name="description" content="eyvercc, design-driven software engineer. Frontend, automation and data, from Santa Rosa de Osos, Colombia, for clients worldwide.">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="EYVER GOMEZ">
 <meta property="og:description" content="Design-driven software engineer. Frontend, automation and data.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://eyvercc.github.io/">
+<meta property="og:url" content="https://eyver.top/">
 <link rel="icon" href="assets/favicon.ico?v=3" sizes="any">
 <link rel="icon" type="image/png" href="assets/favicon.png?v=3">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=3">
@@ -229,8 +241,8 @@
           <div class="chips"><span>JavaScript</span><span>Rust</span><span>WebAssembly</span><span>WebGL</span><span>Manifest V3</span><span>WebAuthn</span></div>
         </div>
         <div class="links">
-          <a class="red es" href="https://eyvercc.github.io/hush/es/" target="_blank" rel="noopener">Abrir la web de Hush ↗</a><a class="red en" href="https://eyvercc.github.io/hush/" target="_blank" rel="noopener">Open the Hush website ↗</a>
-          <a class="es" href="https://eyvercc.github.io/hush/es/#film" target="_blank" rel="noopener">Ver el video con sonido ↗</a><a class="en" href="https://eyvercc.github.io/hush/#film" target="_blank" rel="noopener">Watch the film with sound ↗</a>
+          <a class="red es" href="https://eyver.top/hush/es/" target="_blank" rel="noopener">Abrir la web de Hush ↗</a><a class="red en" href="https://eyver.top/hush/" target="_blank" rel="noopener">Open the Hush website ↗</a>
+          <a class="es" href="https://eyver.top/hush/es/#film" target="_blank" rel="noopener">Ver el video con sonido ↗</a><a class="en" href="https://eyver.top/hush/#film" target="_blank" rel="noopener">Watch the film with sound ↗</a>
           <a href="https://github.com/eyvercc/hush" target="_blank" rel="noopener"><span class="es">Código ↗</span><span class="en">Code ↗</span></a>
         </div>
       </div></div></div>
@@ -259,8 +271,8 @@
           <div class="chips"><span>JavaScript</span><span>Python</span><span>Manifest V3</span><span>yt-dlp</span><span>ffmpeg</span><span>OPFS</span></div>
         </div>
         <div class="links">
-          <a class="red" href="https://eyvercc.github.io/copal/" target="_blank" rel="noopener"><span class="es">Abrir la web de Copal ↗</span><span class="en">Open the Copal website ↗</span></a>
-          <a href="https://eyvercc.github.io/copal/#video" target="_blank" rel="noopener"><span class="es">Ver el video con sonido ↗</span><span class="en">Watch the film with sound ↗</span></a>
+          <a class="red" href="https://eyver.top/copal/" target="_blank" rel="noopener"><span class="es">Abrir la web de Copal ↗</span><span class="en">Open the Copal website ↗</span></a>
+          <a href="https://eyver.top/copal/#video" target="_blank" rel="noopener"><span class="es">Ver el video con sonido ↗</span><span class="en">Watch the film with sound ↗</span></a>
           <a href="https://github.com/eyvercc/copal/releases/latest" target="_blank" rel="noopener"><span class="es">Descargar ↗</span><span class="en">Download ↗</span></a>
           <a href="https://github.com/eyvercc/copal" target="_blank" rel="noopener"><span class="es">Código ↗</span><span class="en">Code ↗</span></a>
         </div>
@@ -291,8 +303,8 @@
           <div class="chips"><span>JavaScript</span><span>Manifest V3</span><span>SVG</span><span>Web Animations</span><span>Web Audio</span></div>
         </div>
         <div class="links">
-          <a class="red es" href="https://eyvercc.github.io/jay/es/" target="_blank" rel="noopener">Abrir la web de Jay ↗</a><a class="red en" href="https://eyvercc.github.io/jay/" target="_blank" rel="noopener">Open the Jay website ↗</a>
-          <a class="es" href="https://eyvercc.github.io/jay/es/#film" target="_blank" rel="noopener">Ver el video con sonido ↗</a><a class="en" href="https://eyvercc.github.io/jay/#film" target="_blank" rel="noopener">Watch the film with sound ↗</a>
+          <a class="red es" href="https://eyver.top/jay/es/" target="_blank" rel="noopener">Abrir la web de Jay ↗</a><a class="red en" href="https://eyver.top/jay/" target="_blank" rel="noopener">Open the Jay website ↗</a>
+          <a class="es" href="https://eyver.top/jay/es/#film" target="_blank" rel="noopener">Ver el video con sonido ↗</a><a class="en" href="https://eyver.top/jay/#film" target="_blank" rel="noopener">Watch the film with sound ↗</a>
           <a href="https://github.com/eyvercc/jay/releases/latest" target="_blank" rel="noopener"><span class="es">Descargar ↗</span><span class="en">Download ↗</span></a>
           <a href="https://github.com/eyvercc/jay" target="_blank" rel="noopener"><span class="es">Código ↗</span><span class="en">Code ↗</span></a>
         </div>
@@ -547,7 +559,7 @@
   };
   items.forEach(it => it.querySelector('.row').addEventListener('click', () => toggle(it, { sound: true })));
 
-  // URL limpia: eyvercc.github.io/p/macos27 (sin #). Abierto como archivo local no se toca la URL.
+  // URL limpia: eyver.top/p/macos27 (sin #). Abierto como archivo local no se toca la URL.
   const setRoute = (id) => {
     if (location.protocol === 'file:') return;
     // Projects live at /p/<id>/; /<id>/ is the project's own web.
@@ -709,7 +721,7 @@
   /* ---------- Inicio ---------- */
   const saved = store.get('lang');
   setLang(saved || 'en');
-  // Enlaces antiguos con # (eyvercc.github.io/#macos27) pasan a la ruta limpia
+  // Enlaces antiguos con # (eyver.top/#macos27) pasan a la ruta limpia
   const start = location.hash ? location.hash.slice(1) : routeId();
   if (start) { openById(start); if (location.hash) setRoute(document.getElementById(start)?.classList.contains('item') ? start : ''); }
 })();

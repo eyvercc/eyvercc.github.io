@@ -10,10 +10,10 @@
   </p>
 
   <p>
-    <a href="https://eyvercc.github.io/">网站</a> ·
+    <a href="https://eyver.top/">网站</a> ·
     <a href="#作品">作品</a> ·
-    <a href="https://eyvercc.github.io/certificates/">证书</a> ·
-    <a href="https://eyvercc.github.io/contact/">联系</a> ·
+    <a href="https://eyver.top/certificates/">证书</a> ·
+    <a href="https://eyver.top/contact/">联系</a> ·
     <a href="#从源码构建">从源码构建</a>
   </p>
 
@@ -30,13 +30,13 @@
 
 | 栏目 | 路径 |
 | :-- | :-- |
-| macOS 27 | [`/p/macos27`](https://eyvercc.github.io/p/macos27/) |
-| Hush | [`/p/hush`](https://eyvercc.github.io/p/hush/) |
-| Copal | [`/p/copal`](https://eyvercc.github.io/p/copal/) |
-| Jay | [`/p/jay`](https://eyvercc.github.io/p/jay/) |
-| 个人 | [`/about`](https://eyvercc.github.io/about/) |
-| 档案 | [`/certificates`](https://eyvercc.github.io/certificates/) |
-| 联系 | [`/contact`](https://eyvercc.github.io/contact/) |
+| macOS 27 | [`/p/macos27`](https://eyver.top/p/macos27/) |
+| Hush | [`/p/hush`](https://eyver.top/p/hush/) |
+| Copal | [`/p/copal`](https://eyver.top/p/copal/) |
+| Jay | [`/p/jay`](https://eyver.top/p/jay/) |
+| 个人 | [`/about`](https://eyver.top/about/) |
+| 档案 | [`/certificates`](https://eyver.top/certificates/) |
+| 联系 | [`/contact`](https://eyver.top/contact/) |
 
 ## 目录
 
@@ -54,9 +54,9 @@
 ## 作品
 
 - **[macOS 27](https://github.com/eyvercc/macos27).** 在终端输入一行命令，让 Arch、Ubuntu 和 Debian 上的 GNOME 拥有 macOS 27 Golden Gate 外观：主题、Liquid Glass、程序坞、笔记应用和本地 AI 照片编辑器，并备份原有设置以便恢复。
-- **[Hush](https://github.com/eyvercc/hush).** 守得住你的秘密：住在你电脑里的 Chrome 密码管理器，没有账户、服务器和订阅。[网站](https://eyvercc.github.io/hush/)。
-- **[Copal](https://github.com/eyvercc/copal).** 留住原图：以最佳质量保存任意网页上的照片、GIF 和视频的 Chrome 扩展，可逐个保存，也可将整页打包为 ZIP。[网站](https://eyvercc.github.io/copal/)。
-- **[Jay](https://github.com/eyvercc/jay).** 所有链接，尽在羽翼之下：一款 Chrome 扩展，可复制所有标签页的链接、一次打开多个链接，并将扩展保存为 ZIP 或 CRX。[网站](https://eyvercc.github.io/jay/)。
+- **[Hush](https://github.com/eyvercc/hush).** 守得住你的秘密：住在你电脑里的 Chrome 密码管理器，没有账户、服务器和订阅。[网站](https://eyver.top/hush/)。
+- **[Copal](https://github.com/eyvercc/copal).** 留住原图：以最佳质量保存任意网页上的照片、GIF 和视频的 Chrome 扩展，可逐个保存，也可将整页打包为 ZIP。[网站](https://eyver.top/copal/)。
+- **[Jay](https://github.com/eyvercc/jay).** 所有链接，尽在羽翼之下：一款 Chrome 扩展，可复制所有标签页的链接、一次打开多个链接，并将扩展保存为 ZIP 或 CRX。[网站](https://eyver.top/jay/)。
 
 ## 截图
 
