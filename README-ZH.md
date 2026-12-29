@@ -34,6 +34,7 @@
 | Hush | [`/p/hush`](https://eyver.top/p/hush/) |
 | Copal | [`/p/copal`](https://eyver.top/p/copal/) |
 | Jay | [`/p/jay`](https://eyver.top/p/jay/) |
+| Avow | [`/p/avow`](https://eyver.top/p/avow/) |
 | 个人 | [`/about`](https://eyver.top/about/) |
 | 档案 | [`/certificates`](https://eyver.top/certificates/) |
 | 联系 | [`/contact`](https://eyver.top/contact/) |
@@ -57,6 +58,7 @@
 - **[Hush](https://github.com/eyvercc/hush).** 守得住你的秘密：住在你电脑里的 Chrome 密码管理器，没有账户、服务器和订阅。[网站](https://eyver.top/hush/)。
 - **[Copal](https://github.com/eyvercc/copal).** 留住原图：以最佳质量保存任意网页上的照片、GIF 和视频的 Chrome 扩展，可逐个保存，也可将整页打包为 ZIP。[网站](https://eyver.top/copal/)。
 - **[Jay](https://github.com/eyvercc/jay).** 所有链接，尽在羽翼之下：一款 Chrome 扩展，可复制所有标签页的链接、一次打开多个链接，并将扩展保存为 ZIP 或 CRX。[网站](https://eyver.top/jay/)。
+- **[Avow](https://github.com/eyvercc/avow).** 说出来，就是你的：像聊天一样使用的配音工作室，在浏览器里克隆你的声音，只重做你修改的那一句。[网站](https://avowpro.web.app/)。
 
 ## 截图
 

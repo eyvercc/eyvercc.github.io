@@ -34,6 +34,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 | Hush | [`/p/hush`](https://eyver.top/p/hush/) |
 | Copal | [`/p/copal`](https://eyver.top/p/copal/) |
 | Jay | [`/p/jay`](https://eyver.top/p/jay/) |
+| Avow | [`/p/avow`](https://eyver.top/p/avow/) |
 | Perfil | [`/about`](https://eyver.top/about/) |
 | Archivo | [`/certificates`](https://eyver.top/certificates/) |
 | Contacto | [`/contact`](https://eyver.top/contact/) |
@@ -57,6 +58,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 - **[Hush](https://github.com/eyvercc/hush).** Sabe guardar un secreto: un gestor de contraseñas para Chrome que vive en el computador, sin cuenta, servidor ni suscripción. [Web](https://eyver.top/hush/es/).
 - **[Copal](https://github.com/eyvercc/copal).** Quédate con el original: una extensión de Chrome que guarda las fotos, los GIF y los vídeos de cualquier página en su mejor calidad, de uno en uno o la página entera en un ZIP. [Web](https://eyver.top/copal/).
 - **[Jay](https://github.com/eyvercc/jay).** Todos tus enlaces bajo un ala: una extensión de Chrome que copia los enlaces de tus pestañas, abre muchos a la vez y guarda extensiones en ZIP o CRX. [Web](https://eyver.top/jay/es/).
+- **[Avow](https://github.com/eyvercc/avow).** Dilo como tuyo: un estudio de voz que funciona como un chat, clona tu voz dentro del navegador y rehace solo la frase que cambias. [Web](https://avowpro.web.app/).
 
 ## Capturas
 
