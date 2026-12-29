@@ -33,6 +33,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 | macOS 27 | [`/p/macos27`](https://eyvercc.github.io/p/macos27/) |
 | Hush | [`/p/hush`](https://eyvercc.github.io/p/hush/) |
 | Copal | [`/p/copal`](https://eyvercc.github.io/p/copal/) |
+| Jay | [`/p/jay`](https://eyvercc.github.io/p/jay/) |
 | Perfil | [`/about`](https://eyvercc.github.io/about/) |
 | Archivo | [`/certificates`](https://eyvercc.github.io/certificates/) |
 | Contacto | [`/contact`](https://eyvercc.github.io/contact/) |
@@ -55,6 +56,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 - **[macOS 27](https://github.com/eyvercc/macos27).** Una línea en la terminal da a GNOME en Arch, Ubuntu y Debian el aspecto de macOS 27 Golden Gate: tema, Liquid Glass, dock, una aplicación de notas y un editor de fotos con IA local, con una copia de los ajustes anteriores para volver atrás.
 - **[Hush](https://github.com/eyvercc/hush).** Sabe guardar un secreto: un gestor de contraseñas para Chrome que vive en el computador, sin cuenta, servidor ni suscripción. [Web](https://eyvercc.github.io/hush/es/).
 - **[Copal](https://github.com/eyvercc/copal).** Quédate con el original: una extensión de Chrome que guarda las fotos, los GIF y los vídeos de cualquier página en su mejor calidad, de uno en uno o la página entera en un ZIP. [Web](https://eyvercc.github.io/copal/).
+- **[Jay](https://github.com/eyvercc/jay).** Todos tus enlaces bajo un ala: una extensión de Chrome que copia los enlaces de tus pestañas, abre muchos a la vez y guarda extensiones en ZIP o CRX. [Web](https://eyvercc.github.io/jay/es/).
 
 ## Capturas
 
