@@ -26,6 +26,6 @@ Please don't disclose the vulnerability publicly until a fix has been released.
 
 ## What doesn't
 
-- The projects themselves. [Hush](https://github.com/eyvercc/hush/security/policy), [Copal](https://github.com/eyvercc/copal/security/policy) and [macOS 27](https://github.com/eyvercc/macos27/security/policy) each have their own policy.
+- The projects themselves. [Hush](https://github.com/eyvercc/hush/security/policy), [Copal](https://github.com/eyvercc/copal/security/policy) and [Bisel](https://github.com/eyvercc/bisel/security/policy) each have their own policy.
 - Missing headers that GitHub Pages does not let a site set.
 - The contact details, which are public on purpose.

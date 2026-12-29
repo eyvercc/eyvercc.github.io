@@ -11,9 +11,9 @@
   const old = 'https://eyverop.github.io/', webs = { __proto__: null,
     monad: 'https://monad.lat/', facegate: 'https://facegateid.web.app/', offtune: 'https://offtunefm.web.app/', checkout: 'https://checkoutya.web.app/',
     'voice-studio': 'https://voicestudioes.web.app/', fanlou: 'https://fanlou.web.app/', sereno: 'https://serenoya.web.app/',
-    telstar: old + 'telstar/', talktype: old + 'talktype/', editstyles: old + 'editstyles/', keepit: '/copal/', bonpland: '/p/macos27/',
+    telstar: old + 'telstar/', talktype: old + 'talktype/', editstyles: old + 'editstyles/', keepit: '/copal/', bonpland: '/p/bisel/', macos27: '/p/bisel/',
   };
-  const [, card, name, rest] = location.pathname.match(/^\/(p\/)?([\w-]+)\/?(.*)$/) || [], to = name === 'macos27' && !card ? '/p/macos27/' : webs[name];
+  const [, card, name, rest] = location.pathname.match(/^\/(p\/)?([\w-]+)\/?(.*)$/) || [], to = name === 'bisel' && !card ? '/p/bisel/' : webs[name];
   if (to) location.replace(to + ((card || to[0] === '/' ? '' : rest) || (to.startsWith(old) ? 'index.html' : '')) + location.search + location.hash);
 })();
 </script>
@@ -177,32 +177,32 @@
       <a href="https://wa.me/573127115299" target="_blank" rel="noopener">WhatsApp</a>
     </div>
 
-    <article class="item" id="macos27" data-group="work">
-      <button class="row" type="button" aria-expanded="false" aria-controls="p-macos27">
-        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 01:</span><span>macOS 27</span></span>
+    <article class="item" id="bisel" data-group="work">
+      <button class="row" type="button" aria-expanded="false" aria-controls="p-bisel">
+        <span class="title"><span><span class="es">Trabajo</span><span class="en">Work</span> 01:</span><span>Bisel</span></span>
         <span class="tag"><span class="es">(Herramienta para Linux, una línea)</span><span class="en">(Linux tool, one line)</span></span>
       </button>
-      <div class="panel" inert id="p-macos27"><div class="inner"><div class="body">
+      <div class="panel" inert id="p-bisel"><div class="inner"><div class="body">
         <div class="slider"><div class="track">
-          <div class="slide"><video src="assets/work/macos27/video.mp4?v=2" poster="assets/work/macos27/video.webp?v=2" muted loop playsinline preload="none" aria-label="macOS 27: one line in the terminal gives a Linux desktop the macOS 27 Golden Gate look"></video></div>
-          <div class="slide contain"><img src="assets/work/macos27/desktop.gif" alt="macOS 27: the system menu, the Control Center and the change to dark" loading="lazy" decoding="async"></div>
-          <div class="slide contain"><img src="assets/work/macos27/glass.gif" alt="macOS 27: Liquid Glass and tinted icons in Settings" loading="lazy" decoding="async"></div>
-          <div class="slide contain"><img src="assets/work/macos27/photos.gif" alt="macOS 27: removing an object from a picture in Photos" loading="lazy" decoding="async"></div>
-          <div class="slide contain"><img src="assets/work/macos27/notes.gif" alt="macOS 27: writing two notes, each one in its tab" loading="lazy" decoding="async"></div>
-          <div class="slide contain"><img src="assets/work/macos27/chrome.gif" alt="macOS 27: Chrome with the Golden Gate colours" loading="lazy" decoding="async"></div>
-          <div class="slide contain"><img src="assets/work/macos27/snip.gif" alt="macOS 27: the snipping bar" loading="lazy" decoding="async"></div>
-          <div class="slide contain"><img src="assets/work/macos27/windows.gif" alt="macOS 27: Mission Control" loading="lazy" decoding="async"></div>
-          <div class="slide contain"><img src="assets/work/macos27/install.gif" alt="macOS 27: the installer in the terminal" loading="lazy" decoding="async"></div>
+          <div class="slide"><video src="assets/work/bisel/video.mp4?v=3" poster="assets/work/bisel/video.webp?v=3" muted loop playsinline preload="none" aria-label="Bisel: one line in the terminal gives a Linux desktop the macOS 27 Golden Gate look"></video></div>
+          <div class="slide contain"><img src="assets/work/bisel/desktop.gif" alt="Bisel: the system menu, the Control Center and the change to dark" loading="lazy" decoding="async"></div>
+          <div class="slide contain"><img src="assets/work/bisel/glass.gif" alt="Bisel: Liquid Glass and tinted icons in Settings" loading="lazy" decoding="async"></div>
+          <div class="slide contain"><img src="assets/work/bisel/photos.gif" alt="Bisel: removing an object from a picture in Photos" loading="lazy" decoding="async"></div>
+          <div class="slide contain"><img src="assets/work/bisel/notes.gif" alt="Bisel: writing two notes, each one in its tab" loading="lazy" decoding="async"></div>
+          <div class="slide contain"><img src="assets/work/bisel/chrome.gif" alt="Bisel: Chrome with the Golden Gate colours" loading="lazy" decoding="async"></div>
+          <div class="slide contain"><img src="assets/work/bisel/snip.gif" alt="Bisel: the snipping bar" loading="lazy" decoding="async"></div>
+          <div class="slide contain"><img src="assets/work/bisel/windows.gif" alt="Bisel: Mission Control" loading="lazy" decoding="async"></div>
+          <div class="slide contain"><img src="assets/work/bisel/install.gif?v=3" alt="Bisel: the installer in the terminal" loading="lazy" decoding="async"></div>
         </div></div>
         <div class="text">
-          <p class="es"><strong>Deja Linux con el aspecto de macOS 27 Golden Gate con una sola línea en la terminal.</strong> Pide la contraseña una vez y cambia tema, iconos, cursor, letra, fondo, barra superior, dock y pantalla de inicio de sesión.</p>
+          <p class="es"><strong>Todo tu escritorio, con otra luz.</strong> Bisel da a Linux el aspecto de macOS con una sola línea en la terminal. Pide la contraseña una vez y cambia tema, iconos, cursor, letra, fondo, barra superior, dock y pantalla de inicio de sesión.</p>
           <p class="es">Trae Notes, una aplicación de notas propia con dibujo, e instala Google Chrome como navegador predeterminado, con colores al estilo de Safari en PC de 64 bits.</p>
           <p class="es">Con Fotos, un clic derecho en una imagen la abre para recortarla, ajustar luz y color, borrar objetos o cambiar el fondo. La IA corre en el propio equipo y ninguna foto sale de él. También cambia de formato fotos, videos y audios desde el menú de Archivos, varios a la vez.</p>
           <p class="es">El dock, los menús y los widgets son de Liquid Glass y curvan lo que tienen detrás. En Ajustes se elige el desenfoque y el color de los iconos.</p>
           <p class="es">También los atajos de Windows 11, una barra de recorte que se mueve o se esconde, historial del portapapeles, diseños de ventanas y conexión con el teléfono. En Arch, la terminal gana pestañas con nombre y color, paneles y paleta de comandos.</p>
           <p class="es">Antes del primer cambio copia los ajustes y el sistema entero, si cabe, y otra línea restaura los ajustes. Funciona en Arch Linux, de Ubuntu 22.04 a 26.10 y en Debian 13.</p>
           <p class="es">El tema y sus iconos son de vinceliuice; los iconos y carpetas de macOS 27, de Apple: no están en el repositorio, cada equipo los descarga al instalar. Sin relación con Apple, Google ni Canonical.</p>
-          <p class="en"><strong>It gives Linux the look of macOS 27 Golden Gate with a single line in the terminal.</strong> It asks for the password once and changes the theme, icons, cursor, font, wallpaper, top bar, dock and login screen.</p>
+          <p class="en"><strong>Your whole desktop, in a different light.</strong> Bisel gives Linux the look of macOS with a single line in the terminal. It asks for the password once and changes the theme, icons, cursor, font, wallpaper, top bar, dock and login screen.</p>
           <p class="en">It brings Notes, a notes app of its own with drawing, and installs Google Chrome as the default browser, with Safari-like colours on 64-bit PCs.</p>
           <p class="en">With Photos, a right click on a picture opens it to crop it, adjust light and colour, remove objects or change the background. The AI runs on the computer itself and no picture leaves it. It also changes the format of pictures, videos and sounds from the menu of Files, several at once.</p>
           <p class="en">The dock, the menus and the widgets are Liquid Glass and bend what is behind them. Settings has the blur and the colour of the icons.</p>
@@ -212,7 +212,7 @@
           <div class="chips"><span>Rust</span><span>Bash</span><span>React</span><span>GNOME Shell</span><span>ONNX Runtime</span><span>Docker</span><span>GitHub Actions</span></div>
         </div>
         <div class="links">
-          <a class="red" href="https://github.com/eyvercc/macos27" target="_blank" rel="noopener"><span class="es">Abrir macOS 27 ↗</span><span class="en">Open macOS 27 ↗</span></a>
+          <a class="red" href="https://github.com/eyvercc/bisel" target="_blank" rel="noopener"><span class="es">Abrir Bisel ↗</span><span class="en">Open Bisel ↗</span></a>
         </div>
       </div></div></div>
     </article>
@@ -255,7 +255,7 @@
       </button>
       <div class="panel" inert id="p-copal"><div class="inner"><div class="body">
         <div class="slider"><div class="track">
-          <div class="slide"><video src="assets/work/copal/video.mp4?v=2" poster="assets/work/copal/video.webp?v=2" muted loop playsinline preload="none" aria-label="Copal: keep the original photo, GIF or video of any page"></video></div>
+          <div class="slide"><video src="assets/work/copal/video.mp4?v=3" poster="assets/work/copal/video.webp?v=3" muted loop playsinline preload="none" aria-label="Copal: keep the original photo, GIF or video of any page"></video></div>
           <div class="slide"><img src="assets/work/copal/panel.webp" alt="The Copal panel: a whole page saved in a ZIP, a channel sorted by views and the open video" loading="lazy" decoding="async"></div>
           <div class="slide"><img src="assets/work/copal/demo.webp" alt="Copal filters a Wikimedia Commons gallery by JPG, picks ten photos and saves them in one ZIP" loading="lazy" decoding="async"></div>
         </div></div>
@@ -286,7 +286,7 @@
       </button>
       <div class="panel" inert id="p-jay"><div class="inner"><div class="body">
         <div class="slider"><div class="track">
-          <div class="slide"><video src="assets/work/jay/video.mp4?v=2" poster="assets/work/jay/video.webp?v=2" muted loop playsinline preload="none" aria-label="Jay: a Chrome extension that gathers, opens and unpacks"></video></div>
+          <div class="slide"><video src="assets/work/jay/video.mp4?v=3" poster="assets/work/jay/video.webp?v=3" muted loop playsinline preload="none" aria-label="Jay: a Chrome extension that gathers, opens and unpacks"></video></div>
           <div class="slide"><img src="assets/work/jay/recoger.webp?v=2" alt="Jay swallows the links of every open tab" loading="lazy" decoding="async"></div>
           <div class="slide"><img src="assets/work/jay/soltar.webp?v=2" alt="Jay opens its wing and the links fly out as tabs" loading="lazy" decoding="async"></div>
           <div class="slide"><img src="assets/work/jay/abrir.webp?v=2" alt="Jay cracks an acorn and an extension comes out as a ZIP" loading="lazy" decoding="async"></div>
@@ -350,7 +350,7 @@
             <span class="when">2026 → <span class="es">Presente</span><span class="en">Present</span></span>
             <div>
               <h3><span class="es">Creador y desarrollador</span><span class="en">Creator &amp; Developer</span></h3>
-              <div class="where"><a href="https://github.com/eyvercc/macos27" target="_blank" rel="noopener">macOS 27 ↗</a></div>
+              <div class="where"><a href="https://github.com/eyvercc/bisel" target="_blank" rel="noopener">Bisel ↗</a></div>
               <p class="es">Diseño y desarrollo de una herramienta que da a GNOME el aspecto de macOS con una línea en la terminal. Aplicaciones propias en Rust, extensiones de GNOME Shell y pruebas automáticas en GitHub Actions.</p>
               <p class="en">Design and development of a tool that gives GNOME the look of macOS with one line in the terminal. Its own apps in Rust, GNOME Shell extensions and automatic tests in GitHub Actions.</p>
             </div>
@@ -560,7 +560,7 @@
   };
   items.forEach(it => it.querySelector('.row').addEventListener('click', () => toggle(it, { sound: true })));
 
-  // URL limpia: eyver.top/p/macos27 (sin #). Abierto como archivo local no se toca la URL.
+  // URL limpia: eyver.top/p/bisel (sin #). Abierto como archivo local no se toca la URL.
   const setRoute = (id) => {
     if (location.protocol === 'file:') return;
     // Projects live at /p/<id>/; /<id>/ is the project's own web.
@@ -731,7 +731,7 @@
   /* ---------- Inicio ---------- */
   const saved = store.get('lang');
   setLang(saved || 'en');
-  // Enlaces antiguos con # (eyver.top/#macos27) pasan a la ruta limpia
+  // Enlaces antiguos con # (eyver.top/#bisel) pasan a la ruta limpia
   const start = location.hash ? location.hash.slice(1) : routeId();
   if (start) { openById(start); if (location.hash) setRoute(document.getElementById(start)?.classList.contains('item') ? start : ''); }
 })();

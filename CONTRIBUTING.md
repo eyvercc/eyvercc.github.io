@@ -5,7 +5,7 @@ This is a personal portfolio, so its texts, its design and the projects in it ar
 ## Issues and questions
 
 - **Something is wrong:** [open an issue](https://github.com/eyvercc/eyvercc.github.io/issues/new) with the address of the page, your browser and a picture.
-- **About one of the projects:** open it in its own repository, [hush](https://github.com/eyvercc/hush/issues), [copal](https://github.com/eyvercc/copal/issues) or [macos27](https://github.com/eyvercc/macos27/issues).
+- **About one of the projects:** open it in its own repository, [hush](https://github.com/eyvercc/hush/issues), [copal](https://github.com/eyvercc/copal/issues) or [bisel](https://github.com/eyvercc/bisel/issues).
 - **Vulnerabilities** do not go in an issue. Report them in private, as the [security policy](SECURITY.md) explains.
 
 ## Building and checking

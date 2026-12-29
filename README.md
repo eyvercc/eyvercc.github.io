@@ -30,7 +30,7 @@ The site is a single static page, with no build step or framework. Each project 
 
 | Section | Route |
 | :-- | :-- |
-| macOS 27 | [`/p/macos27`](https://eyver.top/p/macos27/) |
+| Bisel | [`/p/bisel`](https://eyver.top/p/bisel/) |
 | Hush | [`/p/hush`](https://eyver.top/p/hush/) |
 | Copal | [`/p/copal`](https://eyver.top/p/copal/) |
 | Jay | [`/p/jay`](https://eyver.top/p/jay/) |
@@ -53,7 +53,7 @@ The site is a single static page, with no build step or framework. Each project 
 
 ## Work
 
-- **[macOS 27](https://github.com/eyvercc/macos27).** One line in the terminal gives GNOME on Arch, Ubuntu and Debian the look of macOS 27 Golden Gate: theme, Liquid Glass, dock, a notes app and a photo editor with local AI, with a copy of the old settings to go back.
+- **[Bisel](https://github.com/eyvercc/bisel).** One line in the terminal gives GNOME on Arch, Ubuntu and Debian the look of macOS 27 Golden Gate: theme, Liquid Glass, dock, a notes app and a photo editor with local AI, with a copy of the old settings to go back.
 - **[Hush](https://github.com/eyvercc/hush).** It can keep a secret: a password manager for Chrome that lives on the computer, with no account, server or subscription. [Website](https://eyver.top/hush/).
 - **[Copal](https://github.com/eyvercc/copal).** Keep the original: a Chrome extension that saves the photos, GIFs and videos on any page in their best quality, one by one or the whole page in a ZIP. [Website](https://eyver.top/copal/).
 - **[Jay](https://github.com/eyvercc/jay).** Every link under one wing: a Chrome extension that copies the links of all your tabs, opens many at once and saves extensions as ZIP or CRX. [Website](https://eyver.top/jay/).
@@ -65,7 +65,7 @@ The site is a single static page, with no build step or framework. Each project 
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/work.png" alt="The macOS 27 entry, open" width="100%">
+  <img src="assets/screenshots/work.png" alt="The Bisel entry, open" width="100%">
 </p>
 
 ## Design

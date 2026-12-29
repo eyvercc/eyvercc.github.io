@@ -30,7 +30,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 
 | Sección | Ruta |
 | :-- | :-- |
-| macOS 27 | [`/p/macos27`](https://eyver.top/p/macos27/) |
+| Bisel | [`/p/bisel`](https://eyver.top/p/bisel/) |
 | Hush | [`/p/hush`](https://eyver.top/p/hush/) |
 | Copal | [`/p/copal`](https://eyver.top/p/copal/) |
 | Jay | [`/p/jay`](https://eyver.top/p/jay/) |
@@ -53,7 +53,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 
 ## Trabajos
 
-- **[macOS 27](https://github.com/eyvercc/macos27).** Una línea en la terminal da a GNOME en Arch, Ubuntu y Debian el aspecto de macOS 27 Golden Gate: tema, Liquid Glass, dock, una aplicación de notas y un editor de fotos con IA local, con una copia de los ajustes anteriores para volver atrás.
+- **[Bisel](https://github.com/eyvercc/bisel).** Una línea en la terminal da a GNOME en Arch, Ubuntu y Debian el aspecto de macOS 27 Golden Gate: tema, Liquid Glass, dock, una aplicación de notas y un editor de fotos con IA local, con una copia de los ajustes anteriores para volver atrás.
 - **[Hush](https://github.com/eyvercc/hush).** Sabe guardar un secreto: un gestor de contraseñas para Chrome que vive en el computador, sin cuenta, servidor ni suscripción. [Web](https://eyver.top/hush/es/).
 - **[Copal](https://github.com/eyvercc/copal).** Quédate con el original: una extensión de Chrome que guarda las fotos, los GIF y los vídeos de cualquier página en su mejor calidad, de uno en uno o la página entera en un ZIP. [Web](https://eyver.top/copal/).
 - **[Jay](https://github.com/eyvercc/jay).** Todos tus enlaces bajo un ala: una extensión de Chrome que copia los enlaces de tus pestañas, abre muchos a la vez y guarda extensiones en ZIP o CRX. [Web](https://eyver.top/jay/es/).
@@ -65,7 +65,7 @@ El sitio es una sola página estática, sin compilación ni framework. Cada proy
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/work.png" alt="La entrada de macOS 27, abierta" width="100%">
+  <img src="assets/screenshots/work.png" alt="La entrada de Bisel, abierta" width="100%">
 </p>
 
 ## Diseño
