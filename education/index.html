@@ -86,6 +86,7 @@
   .track::-webkit-scrollbar { display: none; }
   .slide { flex: 0 0 100%; height: 100%; scroll-snap-align: start; position: relative; display: flex; align-items: center; justify-content: center; }
   .slide img, .slide video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .slide video { cursor: pointer; }
   .slide.contain img { object-fit: contain; padding: 14px 14px 40px; cursor: zoom-in; }
   .nav-btns { position: absolute; left: 50%; bottom: 4px; transform: translateX(-50%); display: flex; z-index: 2; color: #fff; }
   .nav-btns.on-light { color: #111; }
@@ -287,7 +288,7 @@
       </button>
       <div class="panel" inert id="p-jay"><div class="inner"><div class="body">
         <div class="slider"><div class="track">
-          <div class="slide"><video src="assets/work/jay/video.mp4?v=3" poster="assets/work/jay/video.webp?v=3" muted loop playsinline disablepictureinpicture preload="none" aria-label="Jay: a Chrome extension that gathers, opens and unpacks"></video></div>
+          <div class="slide"><video src="assets/work/jay/video.mp4?v=4" poster="assets/work/jay/video.webp?v=4" muted loop playsinline disablepictureinpicture preload="none" aria-label="Jay: a Chrome extension that gathers, opens and unpacks"></video></div>
           <div class="slide"><img src="assets/work/jay/recoger.webp?v=2" alt="Jay swallows the links of every open tab" loading="lazy" decoding="async"></div>
           <div class="slide"><img src="assets/work/jay/soltar.webp?v=2" alt="Jay opens its wing and the links fly out as tabs" loading="lazy" decoding="async"></div>
           <div class="slide"><img src="assets/work/jay/abrir.webp?v=2" alt="Jay cracks an acorn and an extension comes out as a ZIP" loading="lazy" decoding="async"></div>
@@ -319,9 +320,9 @@
       </button>
       <div class="panel" inert id="p-avow"><div class="inner"><div class="body">
         <div class="slider"><div class="track">
-          <div class="slide"><video src="assets/work/avow/video.mp4" poster="assets/work/avow/video.webp" muted loop playsinline disablepictureinpicture preload="none" aria-label="Avow: a voice studio that redoes only the line you change"></video></div>
-          <div class="slide"><video src="assets/work/avow/frase.mp4" poster="assets/work/avow/frase.webp" muted loop playsinline disablepictureinpicture preload="none" aria-label="The v of Avow cuts the wrong line and a new one takes its place"></video></div>
-          <div class="slide"><video src="assets/work/avow/voces.mp4" poster="assets/work/avow/voces.webp" muted loop playsinline disablepictureinpicture preload="none" aria-label="Choosing a voice, and cloning one on a laptop"></video></div>
+          <div class="slide"><video src="assets/work/avow/video.mp4?v=2" poster="assets/work/avow/video.webp?v=2" muted loop playsinline disablepictureinpicture preload="none" aria-label="Avow: a voice studio that redoes only the line you change"></video></div>
+          <div class="slide"><video src="assets/work/avow/frase.mp4?v=2" poster="assets/work/avow/frase.webp?v=2" muted loop playsinline disablepictureinpicture preload="none" aria-label="The v of Avow cuts the wrong line and a new one takes its place"></video></div>
+          <div class="slide"><video src="assets/work/avow/voces.mp4?v=2" poster="assets/work/avow/voces.webp?v=2" muted loop playsinline disablepictureinpicture preload="none" aria-label="Choosing a voice, and cloning one on a laptop"></video></div>
         </div></div>
         <div class="text">
           <p class="es"><strong>Dilo como tuyo.</strong> Un estudio de voz que funciona como un chat: escribes el guion, eliges una voz y escuchas.</p>
@@ -553,20 +554,41 @@
   /* ---------- Filas desplegables (una abierta a la vez) ---------- */
   const items = [...document.querySelectorAll('.item')];
   let activeVideo = null;
-  // Aquí el video solo acompaña: arranca al abrir la fila, mudo y en bucle, con las flechas como único mando.
-  // Sonido, barra y pausa están en la web de cada producto. Con «reducir movimiento» no arranca solo y lleva los controles del navegador.
+  // El video suena al abrir la fila, en bucle y con las flechas como único mando; un clic sobre él lo calla o lo activa.
+  // Con «reducir movimiento» no arranca solo y lleva los controles del navegador.
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let silent = false;
+  const sound = (video) => {
+    video.muted = silent;
+    video.play().catch(e => {
+      // Al llegar por un enlace directo el navegador no deja sonar: va mudo hasta el primer clic.
+      if (e.name !== 'NotAllowedError' || video !== activeVideo) return;
+      video.muted = true;
+      video.play().catch(() => {});
+    });
+  };
   const playVideo = (video) => {
     if (activeVideo && activeVideo !== video) activeVideo.pause();
     activeVideo = video;
-    if (video && !calm) video.play().catch(() => {});
+    if (video && !calm) sound(video);
   };
-  // Fuera de la vista no gasta batería.
+  // Fuera de la vista, o con la pestaña oculta, ni suena ni gasta batería.
   const seen = new IntersectionObserver(all => all.forEach(({ target, isIntersecting }) => {
     if (target !== activeVideo || calm) return;
-    isIntersecting ? target.play().catch(() => {}) : target.pause();
+    isIntersecting && !document.hidden ? sound(target) : target.pause();
   }));
-  document.querySelectorAll('.slider video').forEach(video => { video.controls = calm; seen.observe(video); });
+  document.querySelectorAll('.slider video').forEach(video => { video.controls = calm; if (calm) video.muted = false; seen.observe(video); });
+  document.addEventListener('visibilitychange', () => {
+    if (!activeVideo || calm) return;
+    activeVideo.pause();
+    seen.unobserve(activeVideo);
+    seen.observe(activeVideo);
+  });
+  document.addEventListener('click', ({ target }) => {
+    if (!activeVideo || calm) return;
+    if (target === activeVideo) silent = !activeVideo.muted;
+    activeVideo.muted = silent;
+  });
   const navLinks = [...document.querySelectorAll('.nav a[data-group]')];
   const toggle = (item, { scroll = false } = {}) => {
     const willOpen = !item.classList.contains('open');
