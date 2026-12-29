@@ -14,7 +14,7 @@
     telstar: old + 'telstar/', talktype: old + 'talktype/', editstyles: old + 'editstyles/', keepit: '/copal/', bonpland: '/p/macos27/',
   };
   const [, card, name, rest] = location.pathname.match(/^\/(p\/)?([\w-]+)\/?(.*)$/) || [], to = name === 'macos27' && !card ? '/p/macos27/' : webs[name];
-  if (to) location.replace(to + (card || to[0] === '/' ? '' : rest) + location.search + location.hash);
+  if (to) location.replace(to + ((card || to[0] === '/' ? '' : rest) || (to.startsWith(old) ? 'index.html' : '')) + location.search + location.hash);
 })();
 </script>
 <meta name="description" content="eyvercc, design-driven software engineer. Frontend, automation and data, from Santa Rosa de Osos, Colombia, for clients worldwide.">
